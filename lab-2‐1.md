@@ -1,0 +1,1 @@
+in this lab we started off by creating packet tracer accounts and from there we created a simple topology including two switches and 3 devices connected to each switch respectively. we then proceeded to give two computers unique Ip addresses and then ping one off of the other.
