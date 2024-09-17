@@ -1,0 +1,1 @@
+in this lab we learned how to make a simple layer 2 network involving a switch and 4 computers. we mostly learned about cam tables and how swiftly a switch builds a cam table. it was a lot of tedious setting up ip's and subnet masks.
