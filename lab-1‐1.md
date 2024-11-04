@@ -1,0 +1,1 @@
+this lab was a connectivity testing lab that required the use of ping and trace route. if a ping sends through properly it shows that your network is working properly and you are connected to the internet.
